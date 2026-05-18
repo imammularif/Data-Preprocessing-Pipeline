@@ -150,6 +150,5 @@ This engine serves as the foundational data ingestion layer for:
 
 **Imammul Arif**  
 📍 Indonesia  
-
-[![LinkedIn](https://linkedin.com/in/imammularif)  
-[![GitHub](https://github.com/imammularif)
+- **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/imammularif/) 
+- **GitHub Portfolio:** [github.com/imammularif](https://github.com/imammularif)
