@@ -1,5 +1,9 @@
 # Data Preprocessing Pipeline
 
+<p align="center">
+  <img src="assets/data-preprocessing-banner.png" width="100%" alt="Data Preprocessing Pipeline">
+</p>
+
 A Python-based ETL (Extract, Transform, Load) pipeline designed to process raw datasets into clean, structured, and analysis-ready data.
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
